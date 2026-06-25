@@ -1,0 +1,12 @@
+# Build output
+bin/
+target/
+*.class
+
+# IDE
+.idea/
+.settings/
+*.iml
+
+# OS
+.DS_Store
